@@ -1,0 +1,702 @@
+/* General Body and Typography */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    /* Or your preferred font */
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: #ffffff;
+    background-color: #ffffff;
+}
+
+
+h1,
+h2,
+h3 {
+    color: #ffffff;
+    /* Dark Teal - example */
+}
+
+/* Header & Navigation */
+.main-header {
+    color: rgb(255, 255, 255);
+    padding-bottom: 0px;
+    /* Adjust as needed for hero content */
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 0px;
+    padding: 10px 0.3%;
+    /* background-color: #00796B; */
+   position: sticky;
+
+
+}
+
+.navbar .logo {
+    display: flex;
+    align-items: center;
+
+    /* From https://css.glass */
+    background: rgba(0, 0, 0, 0.23);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(9.5px);
+    -webkit-backdrop-filter: blur(9.5px);
+
+    height: 50px;
+    padding: 10px 15px;
+    border-radius: 50px;
+    padding-left: 5px;
+    margin: 5px 0px;
+}
+
+.navbar .logo span {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    font-weight: 550;
+    text-shadow: 1px 1px 2px #00000069;
+}
+
+.navbar .logo img {
+    height: 40px;
+    /* Adjust size */
+    margin-right: 10px;
+    border-radius: 50%;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    height: 50px;
+    width: 520px;
+    padding: 10px 0px;
+    border-radius: 50px;
+    margin: 7px 0px;
+
+    /* From https://css.glass */
+    background: rgba(0, 0, 0, 0.23);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(9.5px);
+    -webkit-backdrop-filter: blur(9.5px);
+
+
+}
+
+.nav-links li {
+    margin-left: 28px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 5px 0px;
+    font-size: 15px;
+    font-weight: 450;
+    text-shadow: 1px 1px 2px #00000060;
+}
+
+.nav-links li:hover {
+    text-decoration: underline;
+    text-underline-offset: 7px;
+}
+
+.nav-links a,
+.my-booking a {
+    color: white;
+    text-decoration: none;
+
+}
+
+.navbar .my-booking {
+    /* From https://css.glass */
+    background: rgba(0, 0, 0, 0.23);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(9.5px);
+    -webkit-backdrop-filter: blur(9.5px);
+
+    height: 50px;
+    width: 120px;
+    padding: 10px 0px;
+    border-radius: 50px;
+    display: flex;
+
+}
+
+.navbar .my-booking a {
+    font-size: 15px;
+    font-weight: 470;
+    text-shadow: 1px 1px 2px #00000060;
+    margin: 2px 20px;
+
+}
+
+.navbar .my-booking:hover {
+    background-color: #4c5af457;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(9.5px);
+    -webkit-backdrop-filter: blur(9.5px);
+}
+
+
+/* Hero Section (Image 2, 3 Background) */
+.hero-section {
+    padding: 0px 20px;
+    height: 105vh;
+    background-size: cover;
+    background-position: center;
+}
+
+.controls {
+    display: flex;
+    justify-content: space-between;
+}
+
+.controls button {
+    padding: 10px 10px;
+    margin: 0px 10px;
+    margin-top: 110px;
+    margin-bottom: 70px;
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+    font-size: 40px;
+    text-shadow: 1px 4px 12px #00000060;
+    color: white;
+    background-color: rgba(255, 255, 255, 0);
+    /* box-shadow: 6px 6px 12px rgba(0, 0, 0, 0.337); */
+}
+
+
+.hero-section h1 {
+    display: inline-block;
+
+    border-radius: 10px;
+    margin-left: 50px;
+    font-size: 5.4em;
+    text-shadow: 2px 2px 8px #0000005f;
+    margin-bottom: 0px;
+    color: white;
+}
+
+.hero-section p {
+    background: rgba(0, 0, 0, 0.23);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(9.5px);
+    -webkit-backdrop-filter: blur(9.5px);
+
+    width: 290px;
+    margin-left: 50px;
+    font-size: 1.15em;
+    text-shadow: 1px 1px 6px #0000004e;
+    margin-bottom: 60px;
+    font-weight: 400;
+    color: white;
+    padding: 5px 20px;
+    padding-bottom: 7px;
+    border-radius: 10px;
+    /* font-family: Arial, Helvetica, sans-serif; */
+
+}
+
+.search-options{
+    background-color: #ffffffb5;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(9.5px);
+    -webkit-backdrop-filter: blur(9.5px);
+    width: 85%;
+    height: 60px;
+    margin-left: 6%;
+    margin-right: 6%;
+    border-radius: 15px;
+    box-sizing: border-box;
+    padding:3px 3px ;
+    position:absolute;
+    z-index: 2;
+}
+
+.search-options button {
+    width: 49.75%;
+    background-color: rgba(206, 59, 59, 0);
+    border:none;
+    cursor: pointer;
+    border-radius: 10px;
+    font-size: 18px;
+    color: #000000e4;
+    font-weight: 600;
+    height: 55px;
+}
+
+.search-options button.active {
+    background-color: #ffffff; /* Dark Teal */
+    color: #000000e4;
+    font-size: 18px;
+    height: 55px;
+    border: 3.5px solid #2d56a3e4 ;
+    border-radius: 10px;
+}
+
+.booking-form-container {
+    
+    background: rgba(0, 0, 0, 0.293);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(9.5px);
+    -webkit-backdrop-filter: blur(9.5px);   
+
+    color: white;
+    padding: 30px 50px;
+    border-radius: 10px;
+    margin-top: 110px;
+    margin-left: 6.5%;
+    margin-right:6.5%;
+    width: 87%;
+    border-start-start-radius: 0px;
+    border-top-right-radius: 0px;
+    position: relative;
+    box-sizing: border-box;
+    box-shadow: 6px 6px 12px rgba(0, 0, 0, 0.337);
+
+}
+
+.booking-form-container .tabs {
+    display: flex;
+    justify-content: start;
+    margin-bottom: 27px;
+    border: 1px solid white;
+    padding-left: 15px;
+    padding-top: 10px;  
+    padding-bottom: 5px;
+
+}
+
+.booking-form-container .tabs label {
+    margin: 0 20px;
+    margin-left: 0px;
+    cursor: pointer;
+    font-weight: 500;
+    color: #ffffff;
+    text-shadow: 1px 1px 2px #00000060;
+}
+.promo-code{
+    margin-top:-5px;
+    margin-left: 32%;
+    margin-right: 0px;
+    padding: 15px 20px;
+    /* border-radius: 5px; */
+    font-size: medium;
+    width: 17%;
+    right: 0px;
+    border: none;
+}
+/* .line{
+ 
+  border-top: rgba(255, 255, 255, 0.43) 2px solid;
+  margin-bottom: 15px;
+
+} */
+.booking-form-container .tabs input[type="radio"] {
+    margin-right: 0px;
+}
+
+.form-inputs{
+    
+    display: grid;
+    grid-template-columns:  auto auto auto auto auto;
+}
+.fI2{
+    margin-top: -20px;
+}
+.form-inputs, .customize-form-inputs {
+    gap: 45px;
+    margin-right: 2%;
+    margin-bottom: 80px;
+}
+.customize-form-inputs{
+    display: grid;
+    grid-template-columns: 350px 120px;
+   height: 345px;
+   
+}
+
+.form-text{
+   margin-bottom: -30px;
+   /* background-color: #004D40; */
+}
+
+.form-text label{
+display: block;
+font-size: 15px;
+margin-bottom: 3px;
+text-shadow: 1px 1px 3px #00000055;
+margin-top: -10px;
+color: white;
+}
+
+.form-inputs input,
+.customize-form-inputs input,.customize-form-inputs select{
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1.1em;
+}
+.fT2{
+    width: 180px; 
+}
+
+.search-btn {
+
+    background-color: #2d56a3e4 ;
+    color: white;
+    padding: 18px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: -25px;
+    margin-left: -50px;
+    
+    font-size: 1.2em;
+    width: 100%;
+    position: absolute;
+    z-index: 4;
+   
+}
+
+.booking-form-container .submit-btn {
+    display: block;
+    position: absolute;
+    z-index: 4;
+    background-color: #2d56a3e4 ;
+    color: white;
+    padding: 18px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 390px;
+    margin-left: -50px;
+    margin-bottom: -90px;
+    font-size: 1.2em;
+    width: 100%;
+}
+
+.checkbox-group {
+    display: flex;
+    flex-direction:row;
+    justify-content: start;
+    /* margin-bottom: 12px; */
+    margin-top: 7px;
+    border: 1px solid rgb(255, 255, 255);
+    padding: 8px;
+    padding-right: 0px;
+    align-content: center;
+}
+.promo-code2{
+    width: 150px;
+    margin-top: 25px;
+    margin-right: 200px;
+    padding: 15px 20px;
+    border: none;
+}
+.promo-code2::placeholder{
+    font-size: medium;
+}
+
+.checkbox-group .checkitem label {
+    margin: 0 20px;
+    margin-left: 0px;
+    cursor: pointer;
+    font-weight: 500;
+    color: #ffffff;
+    text-shadow: 1px 1px 2px #00000060;
+}
+/* top-destinations */
+.top-destinations .tD-heading{
+    margin-top: 330px;
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 34px;
+    margin-left: 0px;
+    color: #000000ce;
+}
+
+.cardo-container {
+    display: flex;
+    gap: 55px; /* Space between cards */
+    padding: 0px;
+    flex-wrap: nowrap;
+    justify-content: center;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    height: 400px;
+    /* background-color: #000000; */
+    /* margin-top: 10px; */
+}
+
+.cardo {
+    width: 110px;/* Initial width of the card */
+    height: 300px; /* Initial height of the card */
+    background-color: #fff;
+    border-radius: 45px;
+   box-shadow: 6px 6px 12px rgba(0, 0, 0, 0.337);
+    overflow: hidden;
+    transition: all 0.4s ease-out; /*Smooth transition for all properties*/
+    cursor: pointer;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-sizing: border-box; /* Include padding in width/height */
+    background-size: cover;
+    background-position: center;
+    margin-top: 40px;
+}
+
+.cardo-content {
+    height: 100px;
+    margin-top: 250px;
+    padding: 12px 15px;
+    opacity: 1;
+    transition: opacity 0.4s ease-out;
+    background-color: rgba(0, 0, 0, 0.29);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(9.5px);
+    -webkit-backdrop-filter: blur(9.5px);  
+}
+
+.cardo h2 {
+    font-weight: 500;
+    margin-top: 0px;
+    color: #ffffffdd;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.cardo p {
+    color: #ffffff97;
+    font-size: 0.9em;
+    line-height: 1.5;
+    font-weight: 500;
+}
+
+
+#card1{
+    background-image:url(Img/ocean.jpg) ;
+}
+#card2{
+    background-image:url(Img/mountain.jpg) ;
+}
+#card3{
+    background-image:url(Img/bagan.jpg) ;
+}
+#card4{
+    background-image:url(Img/ocean.jpg) ;
+}
+#card5{
+    background-image:url(Img/mountain.jpg) ;
+}
+#card6{
+    background-image:url(Img/bagan.jpg) ;
+}
+#card7{
+    background-image:url(Img/ocean.jpg) ;
+}
+/* Hover effect */
+.cardo:hover{
+    width: 280px; /* Expanded width */
+    height: 350px; /* Expanded height */
+    transform: translateY(-10px); /* Slightly lift the card */
+   box-shadow: 6px 6px 12px rgba(0, 0, 0, 0.337);
+}
+
+
+.popular-packages{
+    margin-top: -50px;
+    padding: 50px 11%;
+    text-align: center;
+    /* width: 1500px; */
+    background-image: url(Img/wave.jpg);
+    background-position:center;
+    background-size: cover;
+    /* opacity: 0.1; */
+}
+.package-listo{
+    display: flex;
+    overflow-x: auto; 
+    gap: 90px;
+    padding: 20px 0px;
+    scroll-behavior: smooth;
+}
+.package-cardo img{
+    width: 300px; /* Adjust size as needed */
+    height: 180px; /* Fixed height for consistency */
+    object-fit: cover;
+    border-radius: 8px;
+    border-bottom-left-radius: 0px;
+    border-bottom-right-radius: 0px;
+}
+
+.package-cardo:hover{
+    border-bottom: 8px solid rgb(18, 216, 170);
+}
+.pheading{
+    margin-top: 60px;
+    text-align: center;
+    margin-bottom: 35px;
+    font-size: 34px;
+    font-family:Arial, Helvetica, sans-serif;
+    color: #000000ce;
+    /* margin-left: -370px; */
+}
+.package-cardo {
+    /* border: 1px solid #eee; */
+    border-radius: 10px;
+    /* padding: 15px; */
+    text-align: center;
+    width: 300px; /* For consistent card size */
+    height: 380px;
+  box-shadow: 6px 6px 12px rgba(0, 0, 0, 0.337);
+    background-color: rgb(221, 221, 221);
+    margin-bottom: 0px;
+    /* margin-left: 10px; */
+    /* opacity: 1; */
+}
+
+.package-cardo h3 {
+    margin-top: 12px;
+    margin-bottom: 0px;
+    text-align: left;
+    margin-left: 20px;
+    font-size: 22px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.package-cardo p{
+    margin-top: 8px;
+    text-align: left;
+    margin-left: 20px;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.package-cardo .price {
+    font-size: 1.1em;
+    font-weight: bold;
+    color: #d30f0fcd;
+    text-align: left;
+    margin-left: 20px;
+    margin-bottom: 15px;
+}
+
+.card-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top:10px;
+    margin-left: 17px;
+    margin-right: 20px;
+}
+
+.card-actions button {
+    background-color:rgb(221, 221, 221);
+    color: rgb(0, 0, 0);
+    font-weight: 600;
+    font-size: small;
+    border: none;
+    cursor: pointer;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.card-actions a {
+    text-decoration: none;
+    color: #000000;
+    font-size: 13px;
+}
+
+/* hotel */
+.hotels-section {
+    padding: 50px 20px;
+    text-align: center;
+    margin-top: -50px;
+}
+.hotel-card{
+    display:flex;
+    flex-direction: column;
+    gap: 25px;
+    /* box-shadow: 4px 8px 9px rgba(0, 0, 0, 0.337); */
+}
+.hheading{
+      margin-top: 60px;
+    text-align: center;
+    margin-bottom: 35px;
+    font-size: 34px;
+    font-family:Arial, Helvetica, sans-serif;
+    color: #000000ce;
+    margin-left: 0px;
+    
+}
+.hotel-list {
+    display: flex;
+    margin-left: 10.5%;
+    margin-right: 10.5%;
+    overflow-x: auto; /* For horizontal scrolling/carousel */
+    gap: 50px;
+    padding: 20px 0;
+    scroll-behavior: smooth; /* For smooth scrolling with JS */
+}
+.hotel-card img {
+    width: 230px; /* Adjust size as needed */
+    height: 320px; /* Fixed height for consistency */
+    object-fit: cover;
+    border-radius: 30px;
+    border: 3px solid rgb(18, 216, 170);
+    box-shadow: 6px 6px 12px rgba(0, 0, 0, 0.337);
+}
+.hotel-card button{
+    padding: 12px;
+    border: none;
+    border-bottom: 3px solid rgb(18, 216, 170);
+    border-radius:15px;
+    width:130px;
+    align-self: center;
+    box-shadow: 4px 4px 12px rgba(0, 0, 0, 0.337);
+}
+
+.hotel-card button:hover{
+
+    border: 3px solid rgb(18, 216, 170);
+}
+
+
+/* Responsive Design (Basic examples) */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-links {
+        margin-top: 20px;
+        flex-direction: column;
+    }
+
+    .nav-links li {
+        margin: 10px 0;
+    }
+
+    .hero-section {
+        padding: 50px 10px;
+    }
+
+    .booking-form-container {
+        width: 95%;
+        padding: 20px;
+    }
+
+    .form-inputs, .customize-form-inputs {
+        grid-template-columns: 1fr;
+    }
+
+
+} 
+
+
+
+

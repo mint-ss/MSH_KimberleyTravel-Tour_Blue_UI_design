@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kimberly Travels & Tours</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inria+Sans:wght@400;700&family=Roboto:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali+UI:wght@500&display=swap" rel="stylesheet">
+    
+</head>
+
+<body>
+
+    <header class="main-header">
+
+        <!-- Rotating Background -->
+
+        <div class="hero-section" id="heroSection">
+
+            <nav class="navbar">
+                <div class="logo">
+                    <img src="Img/logo.jpg" alt="Kimberley Travels Logo">
+                    <span>Kimberley Travels & Tours</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Package</a></li>
+                    <li><a href="#">Destination</a></li>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Sign In</a></li>
+                </ul>
+
+                <div class="my-booking">
+                    <a href="#">My Booking</a>
+                </div>
+
+            </nav>
+
+
+            <div class="controls">
+                <button onclick="prevImage()">&lt;</button>
+                <button onclick="nextImage()">&gt;</button>
+            </div>
+
+            <div class="hero-content">
+                <h1 id="heading">NGAPALI BEACH</h1>
+                <p id="paragraph">Rakhine State , Myanmar</p>
+
+                <div class="search-options">
+                    <button class="active">Explore Our Packages</button>
+                    <button>Customize Your Trip</button>
+                </div>
+
+                <div class="booking-form-container">
+
+                    <div class="tabs">
+                        <label><input type="radio" name="trip-type" value="flight-hotel" checked> Flight+Hotel</label>
+                        <label><input type="radio" name="trip-type" value="flight"> Flight+Car</label>
+                        <label><input type="radio" name="trip-type" value="hotel"> Hotel+Car</label>
+                        <label><input type="radio" name="trip-type" value="hotel-flight-car"> Hotel+Flight+Car</label>
+                        <input type="text" placeholder="Promo Code" class="promo-code">
+                    </div>
+
+                    <!-- <div class="line"></div> -->
+                    <div class="form-inputs">
+                        <div class="form-text">
+                            <label for="from">From :</label>
+                            <input type="text" name="from" placeholder=" Destination">
+                        </div>
+                        <div class="form-text">
+                            <label for="to">To :</label>
+                            <input type="text" name="to" placeholder=" Destination">
+                        </div>
+                        <div class="form-text">
+                            <label for="depart">Departure Date :</label>
+                            <input type="datetime-local" name="depart" placeholder="mm/dd/yyyy">
+                        </div>
+                        <div class="form-text">
+                            <label for="arriv">Return Date :</label>
+                            <input type="datetime-local" name="arriv" placeholder="mm/dd/yyyy">
+                        </div>
+                        <div class="form-text">
+                            <label for="adults">Adults (18+)</label>
+                            <input type="number" name="adults" min="0" placeholder="0">
+                        </div>
+                        <div class="form-text">
+                            <label for="children">Children (3-17)</label>
+                            <input type="number" name="children" min="0" placeholder="0">
+                        </div>
+                        <div class="form-text">
+                            <label for="infant">Infant</label>
+                            <input type="number" name="infant" min="0" placeholder="0">
+                        </div>
+                        <div class="form-text">
+                            <label for="room">Room</label>
+                            <input type="number" name="room" min="0" placeholder="0">
+                        </div>
+
+                    </div>
+                    <button class="search-btn">Search</button>
+
+
+                    <div class="customize-form-inputs" style="display: none;">
+                        <div class="form-text fc">
+                            <label for="checkbox-group">Services</label>
+                            <div class="checkbox-group" name="" checkbox-group>
+
+                                <div class="checkitem"><label><input type="checkbox" name="hotel"> Hotel</label></div>
+                                <div class="checkitem"> <label><input type="checkbox" name="flight"> Flight</label>
+                                </div>
+                                <div class="checkitem"> <label><input type="checkbox" name="car"> Car</label></div>
+                                <div class="checkitem"><label><input type="checkbox" name="party"> Party</label></div>
+                                <div class="checkitem"><label><input type="checkbox" name="meals"> Meals</label></div>
+                            </div>
+                        </div>
+                        <input type="text" class="promo-code2" placeholder="Promo Code">
+                        <div class="form-inputs fI2 ">
+                            <div class="form-text fT2">
+                                <label for="from">From :</label>
+                                <input type="text" name="from" placeholder=" Destination">
+                            </div>
+                            <div class="form-text fT2">
+                                <label for="howLong">How Long?</label>
+                                <input type="text" name="howLong" placeholder="mm/dd/yyyy">
+                            </div>
+                            <div class="form-text fT2">
+                                <label for="depart">Departure Date :</label>
+                                <input type="datetime-local" name="depart" placeholder="mm/dd/yyyy">
+                            </div>
+                            <div class="form-text fT2">
+                                <label for="arriv">Return Date :</label>
+                                <input type="datetime-local" name="arriv" placeholder="mm/dd/yyyy">
+                            </div>
+
+                            <div class="form-text fT2 smallbox">
+                                <label for="adults">Adults (18+)</label>
+                                <input type="number" name="adults" min="0" placeholder="0">
+                            </div>
+                            <div class="form-text fT2 smallbox">
+                                <label for="children">Children (3-17)</label>
+                                <input type="number" name="children" min="0" placeholder="0">
+                            </div>
+                            <div class="form-text fT2 smallbox">
+                                <label for="infant">Infant</label>
+                                <input type="number" name="infant" min="0" placeholder="0">
+                            </div>
+                            <div class="form-text fT2">
+                                <label for="cabin">Cabin</label>
+                                <select name="cabin">
+                                    <option>Economy</option>
+                                    <option>Business</option>
+                                </select>
+                            </div>
+                            <div class="form-text fT2">
+                                <label for="budget">Budget</label>
+                                <select name="budget">
+                                    <option>100k++</option>
+                                    <option>200k++</option>
+                                    <option>300k++</option>
+                                </select>
+                            </div>
+                            <div class="form-text fT2">
+                                <label for="hotelN">Any preferred hotels?</label>
+                                <input type="text" name="hotelN">
+                            </div>
+
+
+                            <div class="form-text fT2 smallbox">
+                                <label for="room">Room</label>
+                                <input type="number" name="room" min="0" placeholder="0">
+                            </div>
+                            <div class="form-text fT2">
+                                <label for="roomT">Room Type</label>
+                                <select name="roomT">
+                                    <option>Deluxe</option>
+                                    <option>Deluxe</option>
+                                </select>
+                            </div>
+                        </div>
+                        <button class="submit-btn">Submit</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+
+
+    <section class="top-destinations">
+        <h2 class="tD-heading">Top Destinations</h2>
+        <div class="cardo-container">
+            <div class="cardo" id="card1">
+                <div class="cardo-content">
+                    <h2>Card 1 Title</h2>
+                    <p>This is the content for card 1. Hover over me to expand!</p>
+                </div>
+            </div>
+            <div class="cardo" id="card2">
+                <div class="cardo-content">
+                    <h2>Card 2 Title</h2>
+                    <p>This is the content for card 2. More details here.</p>
+                </div>
+            </div>
+            <div class="cardo" id="card3">
+                <div class="cardo-content">
+                    <h2>Card 3 Title</h2>
+                    <p>This is the content for card 3. Interesting facts.</p>
+                </div>
+            </div>
+            <div class="cardo" id="card4">
+                <div class="cardo-content">
+                    <h2>Card 4 Title</h2>
+                    <p>This is the content for card 4. Even more to see.</p>
+                </div>
+            </div>
+            <div class="cardo" id="card5">
+                <div class="cardo-content">
+                    <h2>Card 5 Title</h2>
+                    <p>This is the content for card 5. Dive deeper!</p>
+                </div>
+            </div>
+            <div class="cardo" id="card6">
+                <div class="cardo-content">
+                    <h2>Card 6 Title</h2>
+                    <p>This is the content for card 6. Discover something new.</p>
+                </div>
+            </div>
+            <div class="cardo" id="card7">
+                <div class="cardo-content">
+                    <h2>Card 7 Title</h2>
+                    <p>This is the content for card 7. The last but not least!</p>
+                </div>
+            </div>
+    </section>
+
+    <section class="popular-packages">
+        <h2 class="pheading">Popular Packages</h2>
+        <div class="package-listo">
+            <div class="package-cardo">
+                <img src="Img/ocean.jpg" alt="Adventure Explorer">
+                <h3>Adventure Explorer</h3>
+                <p>12 Days of incredible adventure with hiking, sightseeing, and cultural experiences.</p>
+                <p class="price">$2,599 Per Person</p>
+                <div class="card-actions">
+                    <button>Book Now</button>
+                    <a href="#">See More Info</a>
+                </div>
+            </div>
+            <div class="package-cardo">
+                <img src="Img/mountain.jpg" alt="Romantic Honeymoon">
+                <h3>Romantic Honeymoon</h3>
+                <p>7 Days of blissful romance with private beaches, exquisite dining, and sunset dinners.</p>
+                <p class="price">$3,599 Per Couple</p>
+                <div class="card-actions">
+                    <button>Book Now</button>
+                    <a href="#">See More Info</a>
+                </div>
+            </div>
+            <div class="package-cardo">
+                <img src="Img/bagan.jpg" alt="Beach Bliss">
+                <h3>Beach Bliss</h3>
+                <p>5 Days of pure relaxation with spa treatments, beach activities, and gourmet dining.</p>
+                <p class="price">$1,899 Per Person</p>
+                <div class="card-actions">
+                    <button>Book Now</button>
+                    <a href="#">See More Info</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="hotels-section">
+        <h2 class="hheading">Hotels</h2>
+        <div class="hotel-list">
+            <div class="hotel-card">
+                <img src="Img/mountain.jpg" alt="Hotel 1">
+                <button>Book Now</button>
+            </div>
+            <div class="hotel-card">
+                <img src="Img/bagan.jpg" alt="Hotel 2">
+                <button>Book Now</button>
+            </div>
+            <div class="hotel-card">
+                <img src="Img/ocean.jpg" alt="Hotel 3">
+                <button>Book Now</button>
+            </div>
+            <div class="hotel-card">
+                <img src="Img/bagan.jpg" alt="Hotel 4">
+                <button>Book Now</button>
+            </div>
+        </div>
+    </section>
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
